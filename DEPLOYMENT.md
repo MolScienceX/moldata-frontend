@@ -14,7 +14,7 @@ Cloudflare 构建配置：
 - Build command：`npm ci --prefix frontend && npm run build --prefix frontend`
 - Deploy command：`npx wrangler deploy --config wrangler.jsonc`
 
-需要一次性授权 Cloudflare GitHub App 访问 `MolScienceX/molsciencex.github.io`。不需要在 GitHub 中保存 Cloudflare API Token 或 Account ID。
+需要一次性授权 Cloudflare GitHub App 访问 `MolScienceX/moldata-frontend`。不需要在 GitHub 中保存 Cloudflare API Token 或 Account ID。
 
 部署使用仓库根目录的 `wrangler.jsonc`。不要重新添加指向仓库根目录的静态资源配置，否则可能把源码当作网站资源上传。
 

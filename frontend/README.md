@@ -116,6 +116,10 @@ Vite 根据运行模式选择配置，而不是根据命令是否在本机执行
 GitHub Actions 执行 `npm run build` 时，Vite 会自动读取仓库中的 `.env.production`。
 不需要额外配置 Repository Variable。
 
+页面地址是 `https://molsciencex.github.io/moldata-frontend/`。工作流用 `--base` 传入仓库名作为
+路径前缀，前端路由通过 `import.meta.env.BASE_URL` 使用同一前缀。Cloudflare 构建不传该参数，
+仍部署在根路径。
+
 ## Cloudflare
 
 Cloudflare 执行同一个 `npm run build`，因此也会自动读取 `.env.production`，不需要
